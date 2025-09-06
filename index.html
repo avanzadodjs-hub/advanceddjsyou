@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AdvancedDJs – Donde la música y el estilo se encuentran</title>
+  <meta name="description" content="Shows de DJs, sonido Yamaha, iluminación profesional y música que hace vibrar cada evento.">
+  <meta name="keywords" content="DJ, música electrónica, eventos, house, techno, trance, fiestas, Córdoba, Argentina">
+  <meta name="theme-color" content="#0f3460">
+
+  <meta property="og:title" content="AdvancedDJs – Música y Estilo">
+  <meta property="og:description" content="Shows de DJs, sonido Yamaha y luces inteligentes para una experiencia única.">
+  <meta property="og:image" content="assets/preview.jpg">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AdvancedDJs – Música y Estilo">
+  <meta name="twitter:description" content="Shows de DJs, sonido Yamaha y luces inteligentes para una experiencia única.">
+  <meta name="twitter:image" content="assets/preview.jpg">
+
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css">
+  <script src="https://unpkg.com/wavesurfer.js@7"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+
+  <header class="hero">
+    <img src="assets/hero-shape.svg" alt="" aria-hidden="true" class="hero-shape">
+
+    <nav class="navbar" aria-label="Principal">
+      <a class="brand" href="#">AdvancedDJs</a>
+
+      <div class="navlinks desktop-only">
+        <a href="#about">Quiénes somos</a>
+        <a href="#presentation">Presentación</a>
+        <a href="#services">Servicios</a>
+        <a href="#multimedia">Multimedia</a>
+        <a href="#contact">Contacto</a>
+      </div>
+
+      <button id="hamburger" class="hamburger mobile-only" aria-label="Abrir menú" aria-controls="drawer" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <div id="drawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+      <div class="drawer-header">
+        <h2 id="drawer-title">Menú</h2>
+        <button id="closeDrawer" class="close-drawer" aria-label="Cerrar menú">✕</button>
+      </div>
+      <a href="#about" class="drawer-link">Quiénes somos</a>
+      <a href="#presentation" class="drawer-link">Presentación</a>
+      <a href="#services" class="drawer-link">Servicios</a>
+      <a href="#multimedia" class="drawer-link">Multimedia</a>
+      <a href="#contact" class="drawer-link">Contacto</a>
+    </div>
+    <div id="overlay" class="overlay" hidden></div>
+
+    <div class="hero-content fade-in">
+      <h1>AdvancedDJs</h1>
+      <p class="slogan">“Donde la música y el estilo se encuentran”</p>
+
+      <div class="dj-names">
+        <p>
+          <span class="dj-name">Cristian Páez – DJ</span><br>
+          <span class="genre g1">Progressive House</span> •
+          <span class="genre g2">Melodic House</span> •
+          <span class="genre g3">Techno</span>
+        </p>
+        <p>
+          <span class="dj-name">Víctor Fernández – DJ</span><br>
+          <span class="genre g4">Indie Dance</span> •
+          <span class="genre g5">Trance</span> •
+          <span class="genre g6">House</span>
+        </p>
+      </div>
+
+      <div class="hero-cta">
+        <a class="btn" href="#multimedia">Escuchar demo</a>
+        <a class="btn outline" href="#contact">Contactar</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="about" class="reveal section-card">
+      <h2>Quiénes Somos</h2>
+      <p><strong>Cristian Páez – DJ</strong><br>Progressive House • Melodic House • Techno</p>
+      <p><strong>Víctor Fernández – DJ</strong><br>Indie Dance • Trance • House</p>
+    </section>
+
+    <section id="presentation" class="reveal section-card">
+      <h2>Presentación</h2>
+      <p>“Soy DJ apasionado por crear experiencias únicas donde la música y el estilo se encuentran. Mi especialidad son los géneros <strong>Electro, Dance y Pop</strong>, que hacen vibrar cada fiesta y evento con la mejor energía.”</p>
+      <p>“Además, contamos con <strong>iluminación profesional con cabezales móviles y luces LED</strong>, junto a un <strong>sistema de sonido de alta calidad YAMAHA</strong>, garantizando un show completo, moderno y de alto nivel.”</p>
+      <p>“También realizamos eventos con <strong>música popular y ritmos latinos</strong> de diferentes géneros, ideales para ocasiones especiales, creando una experiencia única y emocionante para todos los invitados.”</p>
+    </section>
+
+    <section id="services" class="reveal section-card">
+      <h2>Servicios</h2>
+      <ul class="checklist">
+        <li>🎧 DJ Sets personalizados</li>
+        <li>🔊 Sonido premium Yamaha</li>
+        <li>💡 Iluminación inteligente (cabezales móviles + LED)</li>
+        <li>🎉 Eventos con música electrónica, popular y latina</li>
+      </ul>
+    </section>
+
+    <section id="multimedia" class="reveal section-card">
+      <h2>📸 Sección Multimedia</h2>
+      <p class="muted">👉 Escuchá nuestra música y mirá algunos momentos.</p>
+
+      <!-- SoundCloud track embed (actualizado) -->
+      <div class="embed-container sc-embed">
+        <iframe width="100%" height="166" scrolling="no" frameborder="0" allow="autoplay"
+          src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fahmad-maymon%2Falan-walker-mashup-naresh&color=%2300fff5&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false">
+        </iframe>
+      </div>
+
+      <!-- Video ejemplo -->
+      <div class="embed-container">
+        <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="YouTube video player"
+          frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen></iframe>
+      </div>
+
+      <!-- Galería con Lightbox -->
+      <div class="gallery">
+        <a href="assets/gallery1.svg" data-lightbox="galeria" data-title="Evento 1">
+          <img src="assets/gallery1.svg" alt="Evento 1">
+        </a>
+        <a href="assets/gallery2.svg" data-lightbox="galeria" data-title="Evento 2">
+          <img src="assets/gallery2.svg" alt="Evento 2">
+        </a>
+        <a href="assets/gallery3.svg" data-lightbox="galeria" data-title="Evento 3">
+          <img src="assets/gallery3.svg" alt="Evento 3">
+        </a>
+        <a href="assets/gallery4.svg" data-lightbox="galeria" data-title="Evento 4">
+          <img src="assets/gallery4.svg" alt="Evento 4">
+        </a>
+      </div>
+    </section>
+
+    <section id="contact" class="reveal section-card">
+      <h2>Contacto</h2>
+      <div class="contact-buttons contact-lg">
+        <a href="https://wa.me/543584820903" class="btn-contact cristian" data-icon="📱" aria-label="WhatsApp Cristian Páez">
+          Cristian Páez — WhatsApp
+        </a>
+        <a href="https://wa.me/543584871451" class="btn-contact victor" data-icon="📱" aria-label="WhatsApp Víctor Fernández">
+          Víctor Fernández — WhatsApp
+        </a>
+        <a href="mailto:avanzadodjs@gmail.com" class="btn-contact email" data-icon="📧" aria-label="Enviar Email">
+          Email — avanzadodjs@gmail.com
+        </a>
+        <a href="https://instagram.com/advanceddjs" target="_blank" rel="noopener" class="btn-contact insta" data-icon="📸" aria-label="Instagram AdvancedDJs">
+          Instagram — @advanceddjs
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> AdvancedDJs. Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- Fixed bottom player -->
+  <div class="bottom-player" role="group" aria-label="Reproductor fijo">
+    <div class="bp-left">
+      <button id="prevBtn" class="bp-btn" aria-label="Anterior">⏮️</button>
+      <button id="playPauseBtn" class="bp-btn" aria-label="Reproducir">▶️</button>
+      <button id="nextBtn" class="bp-btn" aria-label="Siguiente">⏭️</button>
+    </div>
+    <div class="bp-center">
+      <div id="trackTitle" class="track-title">Cargando…</div>
+      <div id="waveform" class="waveform"></div>
+      <input id="seek" type="range" min="0" max="100" value="0" step="1" aria-label="Progreso" />
+    </div>
+    <div class="bp-right">
+      <input id="volume" type="range" min="0" max="1" step="0.05" value="1" aria-label="Volumen" />
+    </div>
+  </div>
+
+  <script>
+    window.ADJS_TRACKS = ['AdvancedDJs_Track_1.mp3', 'AdvancedDJs_Track_2.mp3', 'AdvancedDJs_Track_3.mp3', 'AdvancedDJs_Track_4.mp3'];
+  </script>
+  <script src="script.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script>
+</body>
+</html>

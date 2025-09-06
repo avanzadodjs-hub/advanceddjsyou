@@ -1,0 +1,8 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 600' preserveAspectRatio='none'>
+  <defs><linearGradient id='lg' x1='0' y1='0' x2='1' y2='1'><stop stop-color='#00fff5'/><stop offset='1' stop-color='#0f3460'/></linearGradient></defs>
+  <g fill='none' stroke='url(#lg)' stroke-width='2' opacity='.65'>
+    <path d='M0 520 Q200 460 400 500 T800 480 T1200 520'/>
+    <path d='M0 420 Q200 360 400 400 T800 380 T1200 420' opacity='.7'/>
+    <path d='M0 320 Q200 260 400 300 T800 280 T1200 320' opacity='.5'/>
+  </g>
+</svg>
